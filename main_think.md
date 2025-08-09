@@ -7,38 +7,6 @@
 这是我整理好的，帮我梳理一下。
 
 ## Answer
-*Thinking...*
-
-> **Assessing the User Input**
-> 
-> I'm now immersed in deconstructing the user's input. The initial focus is on the four key points. I see the first point as particularly critical, breaking down the distinct goals and standards across different roles like Product, Dev, Test, and Ops. This looks like a valuable framework to analyze further.
-> 
-> 
-> **Framing the Strategic Context**
-> 
-> I'm now drilling down into the user's strategic context. Specifically, I'm focusing on how the company's evolution (MVP to Maturity) shapes team goals and standards, a crucial element. This top-down approach seems pivotal in crafting the framework to follow.
-> 
-> 
-> **Unpacking the Key Concepts**
-> 
-> I'm now immersed in breaking down the core ideas within the user's points. I'm structuring this into a clear, logical sequence. The focus is shifting towards distilling the overarching philosophy of phased development. This involves relating the company's strategic stages with each team's roles.
-> 
-> 
-> **Mapping the User's Blueprint**
-> 
-> I'm dissecting the user's comprehensive plan. Specifically, I'm working on an execution-oriented structure, focusing on a phased approach. I'm thinking about the "How" - breaking down large goals into manageable stages and assigning roles accordingly. This feels like the crux of it.
-> 
-> 
-> **Formulating a Response**
-> 
-> I'm now actively compiling the crucial aspects of the user's directives to formulate a robust Chinese response. The preliminary structure is in place, including the essential sections. I've also begun translating and refining the language, focusing on clarity and precision.
-> 
-> 
-> **Organizing for Output**
-> 
-> I'm now transitioning from the analytical to the drafting stage. I've structured the key components and created the sections. I'm currently focused on translating each section into Chinese, while maintaining the original intent. This demands precision and clarity.
-> 
-> 
 好的，这是对您整理的四个要点的梳理和提炼。您已经将核心思想整理得非常清晰了，我将它们整合成一个更具逻辑层次和递进关系的结构，以便于理解和传达。
 
 ---
